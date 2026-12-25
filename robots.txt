@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://nicedevelopments.github.io/sitemap.xml
 Sitemap: https://nicedevelopments.github.io/haushaltsbuch/sitemap.xml
 Sitemap: https://nicedevelopments.github.io/stay-awake/sitemap.xml
 Sitemap: https://nicedevelopments.github.io/notescan-guide/sitemap.xml
